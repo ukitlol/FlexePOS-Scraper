@@ -1,0 +1,28 @@
+# ---------------------------------------------------------------------------
+# Only the program belongs in git. Everything below is private data:
+# credentials, the database, payroll, employee records and their backups.
+# ---------------------------------------------------------------------------
+
+# credentials - copy app/config.example.ini to config.ini instead
+config.ini
+
+# the database and anything like it
+*.db
+*.db-journal
+*.sqlite
+*.sql
+
+# backups, flags, error screenshots, logs
+data/
+
+# payroll workbooks, time imports, employee import sheets (SSNs, bank details)
+Payroll/
+Paylocity/
+Reference/
+Sales/
+
+# Office lock files and Python leftovers
+~$*
+__pycache__/
+*.pyc
+*.log
